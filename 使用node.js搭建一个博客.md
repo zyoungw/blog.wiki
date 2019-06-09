@@ -20,6 +20,7 @@ npm i -g supervisor
 supervisor app
 
 6 使用Robomongo
+
 Robomongo 是一个基于shell的跨平台开源MongoDB管理工具。提供语法高亮、自动完成、差别视图等。
 下载安装后，运行blog。
 初次打开Robomongo, 单击create按钮创建一个名为blog（自定义名字）的数据库链接（默认监听 localhost:27017），单击connect按钮就连接到数据库了。
