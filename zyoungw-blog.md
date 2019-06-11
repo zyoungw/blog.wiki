@@ -1,0 +1,3 @@
+欢迎访问我的github
+
+本项目是基于nodejs和express构建的一个建议版的博客项目。
